@@ -1,9 +1,9 @@
 {
-  "version": "0.9.74-beta",
-  "build": 180,
-  "url": "https://github.com/esportslegalnews/litarbi-releases/releases/download/v0.9.74-beta/LitArbi-0.9.74.zip",
+  "version": "0.9.80-beta",
+  "build": 181,
+  "url": "https://github.com/esportslegalnews/litarbi-releases/releases/download/v0.9.80-beta/LitArbi-0.9.80.zip",
   "minimumSystemVersion": "14.0",
-  "notes": "0.9.74-beta 180 Paris\n• Swiss and German citations give the page first: \"Beilage 3, S. 4, Rz. 12\", \"Anlage K 1, S. 4, Rn. 12\".\n• Update Exhibits numbers an earlier filing offered on a BO line like any Beilage, and keeps its label linked.\n• A BO label whose document has no number keeps its link, and LitArbi says which document needs one.\n• In a Swiss matter the Vollmacht is Beilage A, and Update keeps lettered Beilagen.",
+  "notes": "0.9.80-beta 181 Paris\n• US litigation: PX-1 / DX-1, Exhibit 1 or Exhibit A, case law by name in Bluebook style; Movant and Petitioner.\n• Swiss court practice: Beilage A for the power of attorney, the Beweismittelverzeichnis, evidence offers from Word.\n• Justitia.Swiss: send a brief and its exhibits to a Swiss court as a draft; nothing is filed until you click Submit.\n• Swisscom Sign for qualified signatures; Vertec: documents, filing, time entries and a conflict check.\n• The matter folder: find the matter's folder on your file server by your firm's number, import and save back.\n• Find Case Law… and Check Case Citations…; LitArbi ▸ Integrations… shows what fits where you practise.\n• International arbitration in English, French, Spanish, Portuguese or German; translation on the Mac (macOS 26).\n• A rebuilt chronology, restore a shared matter as it was, File ▸ Switch Matter… (⇧⌘O), and fixes.",
   "name": "Paris",
-  "dmg": "https://github.com/esportslegalnews/litarbi-releases/releases/download/v0.9.74-beta/LitArbi-0.9.74.dmg"
+  "dmg": "https://github.com/esportslegalnews/litarbi-releases/releases/download/v0.9.80-beta/LitArbi-0.9.80.dmg"
 }
