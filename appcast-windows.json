@@ -1,37 +1,37 @@
 {
-  "version": "0.9.74-beta",
-  "build": 84,
+  "version": "0.9.80-beta",
+  "build": 85,
   "name": "Paris",
-  "url": "https://github.com/esportslegalnews/litarbi-releases/releases/download/v0.9.74-beta/LitArbiSetup-0.9.74-beta.exe",
+  "url": "https://github.com/esportslegalnews/litarbi-releases/releases/download/v0.9.80-beta/LitArbiSetup-0.9.80-beta.exe",
   "minimumSystemVersion": "10.0.17763",
   "packages": {
     "x64": {
-      "url": "https://github.com/esportslegalnews/litarbi-releases/releases/download/v0.9.74-beta/LitArbi-0.9.74-beta-win-x64.zip",
-      "sha256": "99ebc598a7476a6d85847a8deeaa3bc143b2a3d53b130b81d8bf948477cc4fb3",
-      "size": 17970910
+      "url": "https://github.com/esportslegalnews/litarbi-releases/releases/download/v0.9.80-beta/LitArbi-0.9.80-beta-win-x64.zip",
+      "sha256": "b37001e8330e7a1f4e4c10cfd0806cbf89f209c37cbedc83960a28dc9ff44306",
+      "size": 17941604
     },
     "arm64": {
-      "url": "https://github.com/esportslegalnews/litarbi-releases/releases/download/v0.9.74-beta/LitArbi-0.9.74-beta-win-arm64.zip",
-      "sha256": "2677c43e82c477e7fc7d28b4eca5a4c8269f371ae853141688f9e5bd2c5ec1e4",
-      "size": 17463984
+      "url": "https://github.com/esportslegalnews/litarbi-releases/releases/download/v0.9.80-beta/LitArbi-0.9.80-beta-win-arm64.zip",
+      "sha256": "7e10258d29bc161c57cb20482330ab7a8d6fe1c32eb774a7e137aec0eb80b4ca",
+      "size": 17420704
     }
   },
   "msi": {
     "x64": {
-      "url": "https://github.com/esportslegalnews/litarbi-releases/releases/download/v0.9.74-beta/LitArbi-0.9.74-beta-x64.msi",
-      "sha256": "7d261e256420a13fe33f2a7a658a98d5bb6cce7f54041e651882e815e3ea63d2",
-      "size": 13103104
+      "url": "https://github.com/esportslegalnews/litarbi-releases/releases/download/v0.9.80-beta/LitArbi-0.9.80-beta-x64.msi",
+      "sha256": "52ecf8771e5e2c81a80b07b9320037a9059ac20f230c707dfb6e210cfcc6deae",
+      "size": 13058048
     },
     "arm64": {
-      "url": "https://github.com/esportslegalnews/litarbi-releases/releases/download/v0.9.74-beta/LitArbi-0.9.74-beta-arm64.msi",
-      "sha256": "df561b0916fe0ab7d7590b7dfb9ed318c2f99fc8041f70a64370681e7e1b3210",
-      "size": 12709888
+      "url": "https://github.com/esportslegalnews/litarbi-releases/releases/download/v0.9.80-beta/LitArbi-0.9.80-beta-arm64.msi",
+      "sha256": "237745d9612a3fc352c8a1fd29cae220640007915addf8da5a71f8322be85cce",
+      "size": 12660736
     }
   },
   "adminKit": {
-    "url": "https://github.com/esportslegalnews/litarbi-releases/releases/download/v0.9.74-beta/LitArbi-AdminKit-0.9.74-beta.zip",
-    "sha256": "9a1fe595109d65398fc8db27e7e4080311b12cd8398f61e6a8ff1d90c14f1a79",
+    "url": "https://github.com/esportslegalnews/litarbi-releases/releases/download/v0.9.80-beta/LitArbi-AdminKit-0.9.80-beta.zip",
+    "sha256": "70727c8abdda616fd7603e488866812297a59c9ba52118217a593bdfbe0d4f99",
     "size": 10208
   },
-  "notes": "LitArbi 0.9.74-beta “Paris” (build 84): pinpoints in the matter's language.\n• Citations write their page and paragraph signs as the matter does: \"Beilage 3, S. 4, Rz. 12\" in a Swiss matter, \"Anlage K 1, S. 4, Rn. 12\" in a matter from Germany — the page first, as Swiss and German briefs cite — and \"par.\" and \"p.\" in French, \"párr.\" in Spanish, \"parág.\" in Portuguese. This holds where a template says \"¶\" and \"p.\", when Update Exhibits rewrites a citation, for a submission cited by its name, in cross-references to your own paragraphs and in the index of authorities.\n• Several pages keep the language's own sign: \"pp.\" in English, Spanish and Portuguese; \"S.\" in German and \"p.\" in French.\n• With the exhibit number placed after the description, the number now also comes before a Portuguese or Malay pinpoint.\nWindows 10 (1809) or later, x64 or ARM64."
+  "notes": "LitArbi 0.9.80-beta “Paris” (build 85): the Switzerland release — Swiss court practice, filing and signing, Vertec, US litigation, and arbitration in four more languages.\n• Swiss court practice: Beilagen numbered as Swiss briefs cite them, evidence offers (BO lines) with the means of evidence and the Beweismittelverzeichnis, and references to your own numbered paragraphs (Submission ▸ Insert Paragraph Reference…). A submission offered on a BO line is a Beilage, and the power of attorney is Beilage A.\n• Justitia.Swiss: send a submission to a Swiss court from LitArbi (Submission ▸ Send to Justitia.Swiss…) and fetch what the court sends back (Justitia.Swiss Inbox…).\n• Swisscom Sign: sign a brief with a qualified electronic signature (Settings ▸ Swisscom Sign).\n• Vertec: link a matter to its Mandat, file documents and time to it, and run the conflict check when you open a new matter (Settings ▸ Vertec, Submission ▸ Vertec…).\n• Working time: LitArbi keeps the time you spend on a matter; review it under Matter ▸ Time Entries… and send it to Vertec.\n• US litigation: trial exhibit numbering (PX-, DX-, lettered exhibits), Movant and Petitioner, and case law cited by name.\n• International arbitration in French, Spanish, Portuguese and German: one switch sets the citations, lists and dates of a matter in its language. Dates in citations follow the matter's language.\n• Find Case Law: search national case-law databases and add a decision to the matter's authorities (File ▸ Find Case Law…).\n• Translation on this PC: translate a document without sending it anywhere (an optional download).\n• File ▸ Integrations…: one place to connect LitArbi with your firm's software, AI assistants and services.\n• The List of Exhibits as Excel, and an exhibit list read in from Excel or CSV (File ▸ Export, File ▸ Import); import from Exhibit Manager (File ▸ Import ▸ From Exhibit Manager…).\n• Sub-collections, restoring a matter from your firm's LitArbi Server as it was at a given moment, and synced folders shown as one card per service.\n• LitArbi for Word: evidence offers can now be inserted from the add-in next to this LitArbi, and Update Exhibits always keeps an evidence offer's label as a label.\n• Signing in to a LitArbi Server: when two-step sign-in or a new password must be set up in the browser first, LitArbi says so and opens the right page.\n• Translations keep their names: the provider and language at the end of a translation's file name are never cut, and DeepL's usage limits are named when one is reached.\nWindows 10 (1809) or later, x64 or ARM64."
 }
