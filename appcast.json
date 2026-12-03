@@ -1,9 +1,9 @@
 {
-  "version": "0.9.80-beta",
-  "build": 181,
-  "url": "https://github.com/esportslegalnews/litarbi-releases/releases/download/v0.9.80-beta/LitArbi-0.9.80.zip",
+  "version": "0.9.81-beta",
+  "build": 182,
+  "url": "https://github.com/esportslegalnews/litarbi-releases/releases/download/v0.9.81-beta/LitArbi-0.9.81.zip",
   "minimumSystemVersion": "14.0",
-  "notes": "0.9.80-beta 181 Paris\n• US litigation: PX-1 / DX-1, Exhibit 1 or Exhibit A, case law by name in Bluebook style; Movant and Petitioner.\n• Swiss court practice: Beilage A for the power of attorney, the Beweismittelverzeichnis, evidence offers from Word.\n• Justitia.Swiss: send a brief and its exhibits to a Swiss court as a draft; nothing is filed until you click Submit.\n• Swisscom Sign for qualified signatures; Vertec: documents, filing, time entries and a conflict check.\n• The matter folder: find the matter's folder on your file server by your firm's number, import and save back.\n• Find Case Law… and Check Case Citations…; LitArbi ▸ Integrations… shows what fits where you practise.\n• International arbitration in English, French, Spanish, Portuguese or German; translation on the Mac (macOS 26).\n• A rebuilt chronology, restore a shared matter as it was, File ▸ Switch Matter… (⇧⌘O), and fixes.",
+  "notes": "0.9.81-beta 182 Paris\n• Deliver Bundle keeps each ZIP's password in this Mac's keychain, and shows it again when you deliver the same bundle.\n• File ▸ Export ▸ ZIP Passwords… lists every delivered ZIP with its password; Find ZIP… finds the password of a moved or renamed copy.\n• Settings: the General and Matter Folders pages fit the window again.",
   "name": "Paris",
-  "dmg": "https://github.com/esportslegalnews/litarbi-releases/releases/download/v0.9.80-beta/LitArbi-0.9.80.dmg"
+  "dmg": "https://github.com/esportslegalnews/litarbi-releases/releases/download/v0.9.81-beta/LitArbi-0.9.81.dmg"
 }
