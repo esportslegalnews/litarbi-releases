@@ -1,9 +1,9 @@
 {
-  "version": "0.9.81-beta",
-  "build": 182,
-  "url": "https://github.com/esportslegalnews/litarbi-releases/releases/download/v0.9.81-beta/LitArbi-0.9.81.zip",
+  "version": "0.9.82-beta",
+  "build": 183,
+  "url": "https://github.com/esportslegalnews/litarbi-releases/releases/download/v0.9.82-beta/LitArbi-0.9.82.zip",
   "minimumSystemVersion": "14.0",
-  "notes": "0.9.81-beta 182 Paris\n• Deliver Bundle keeps each ZIP's password in this Mac's keychain, and shows it again when you deliver the same bundle.\n• File ▸ Export ▸ ZIP Passwords… lists every delivered ZIP with its password; Find ZIP… finds the password of a moved or renamed copy.\n• Settings: the General and Matter Folders pages fit the window again.",
+  "notes": "0.9.82-beta 183 Paris\n• Security update: licences are now signed with a new key. Please install it before 31 December 2026.\n• From 1 January 2027 the licence service renews licences only for LitArbi 0.9.82 and later.\n• A licence the licence service no longer knows ends at the next check, with a message.",
   "name": "Paris",
-  "dmg": "https://github.com/esportslegalnews/litarbi-releases/releases/download/v0.9.81-beta/LitArbi-0.9.81.dmg"
+  "dmg": "https://github.com/esportslegalnews/litarbi-releases/releases/download/v0.9.82-beta/LitArbi-0.9.82.dmg"
 }
