@@ -1,37 +1,37 @@
 {
-  "version": "0.9.80-beta",
-  "build": 85,
+  "version": "0.9.82-beta",
+  "build": 86,
   "name": "Paris",
-  "url": "https://github.com/esportslegalnews/litarbi-releases/releases/download/v0.9.80-beta/LitArbiSetup-0.9.80-beta.exe",
+  "url": "https://github.com/esportslegalnews/litarbi-releases/releases/download/v0.9.82-beta/LitArbiSetup-0.9.82-beta.exe",
   "minimumSystemVersion": "10.0.17763",
   "packages": {
     "x64": {
-      "url": "https://github.com/esportslegalnews/litarbi-releases/releases/download/v0.9.80-beta/LitArbi-0.9.80-beta-win-x64.zip",
-      "sha256": "b37001e8330e7a1f4e4c10cfd0806cbf89f209c37cbedc83960a28dc9ff44306",
-      "size": 17941604
+      "url": "https://github.com/esportslegalnews/litarbi-releases/releases/download/v0.9.82-beta/LitArbi-0.9.82-beta-win-x64.zip",
+      "sha256": "05ee36249f6d0e201007a749613eae5a2f3291416fde6ce2d6c738dae44afea5",
+      "size": 17944337
     },
     "arm64": {
-      "url": "https://github.com/esportslegalnews/litarbi-releases/releases/download/v0.9.80-beta/LitArbi-0.9.80-beta-win-arm64.zip",
-      "sha256": "7e10258d29bc161c57cb20482330ab7a8d6fe1c32eb774a7e137aec0eb80b4ca",
-      "size": 17420704
+      "url": "https://github.com/esportslegalnews/litarbi-releases/releases/download/v0.9.82-beta/LitArbi-0.9.82-beta-win-arm64.zip",
+      "sha256": "2725a7dbb41b0f64f16122ce786ec2a17bd7f63962dd59f0af0410a97f181cdc",
+      "size": 17423433
     }
   },
   "msi": {
     "x64": {
-      "url": "https://github.com/esportslegalnews/litarbi-releases/releases/download/v0.9.80-beta/LitArbi-0.9.80-beta-x64.msi",
-      "sha256": "52ecf8771e5e2c81a80b07b9320037a9059ac20f230c707dfb6e210cfcc6deae",
+      "url": "https://github.com/esportslegalnews/litarbi-releases/releases/download/v0.9.82-beta/LitArbi-0.9.82-beta-x64.msi",
+      "sha256": "d47a8f4946981014825d8b4b7c12f32f1d98df2dd546e8167de05feef19e6d3b",
       "size": 13058048
     },
     "arm64": {
-      "url": "https://github.com/esportslegalnews/litarbi-releases/releases/download/v0.9.80-beta/LitArbi-0.9.80-beta-arm64.msi",
-      "sha256": "237745d9612a3fc352c8a1fd29cae220640007915addf8da5a71f8322be85cce",
-      "size": 12660736
+      "url": "https://github.com/esportslegalnews/litarbi-releases/releases/download/v0.9.82-beta/LitArbi-0.9.82-beta-arm64.msi",
+      "sha256": "6e84b5801a5662d7d92028765119caa972bc2307b47a367deb9f3e61ca63f565",
+      "size": 12668928
     }
   },
   "adminKit": {
-    "url": "https://github.com/esportslegalnews/litarbi-releases/releases/download/v0.9.80-beta/LitArbi-AdminKit-0.9.80-beta.zip",
-    "sha256": "70727c8abdda616fd7603e488866812297a59c9ba52118217a593bdfbe0d4f99",
+    "url": "https://github.com/esportslegalnews/litarbi-releases/releases/download/v0.9.82-beta/LitArbi-AdminKit-0.9.82-beta.zip",
+    "sha256": "851abf07ee656c0b36e2279aa6c8577eb73d7418c50587c0348f8f8c9b15fe6e",
     "size": 10208
   },
-  "notes": "LitArbi 0.9.80-beta “Paris” (build 85): the Switzerland release — Swiss court practice, filing and signing, Vertec, US litigation, and arbitration in four more languages.\n• Swiss court practice: Beilagen numbered as Swiss briefs cite them, evidence offers (BO lines) with the means of evidence and the Beweismittelverzeichnis, and references to your own numbered paragraphs (Submission ▸ Insert Paragraph Reference…). A submission offered on a BO line is a Beilage, and the power of attorney is Beilage A.\n• Justitia.Swiss: send a submission to a Swiss court from LitArbi (Submission ▸ Send to Justitia.Swiss…) and fetch what the court sends back (Justitia.Swiss Inbox…).\n• Swisscom Sign: sign a brief with a qualified electronic signature (Settings ▸ Swisscom Sign).\n• Vertec: link a matter to its Mandat, file documents and time to it, and run the conflict check when you open a new matter (Settings ▸ Vertec, Submission ▸ Vertec…).\n• Working time: LitArbi keeps the time you spend on a matter; review it under Matter ▸ Time Entries… and send it to Vertec.\n• US litigation: trial exhibit numbering (PX-, DX-, lettered exhibits), Movant and Petitioner, and case law cited by name.\n• International arbitration in French, Spanish, Portuguese and German: one switch sets the citations, lists and dates of a matter in its language. Dates in citations follow the matter's language.\n• Find Case Law: search national case-law databases and add a decision to the matter's authorities (File ▸ Find Case Law…).\n• Translation on this PC: translate a document without sending it anywhere (an optional download).\n• File ▸ Integrations…: one place to connect LitArbi with your firm's software, AI assistants and services.\n• The List of Exhibits as Excel, and an exhibit list read in from Excel or CSV (File ▸ Export, File ▸ Import); import from Exhibit Manager (File ▸ Import ▸ From Exhibit Manager…).\n• Sub-collections, restoring a matter from your firm's LitArbi Server as it was at a given moment, and synced folders shown as one card per service.\n• LitArbi for Word: evidence offers can now be inserted from the add-in next to this LitArbi, and Update Exhibits always keeps an evidence offer's label as a label.\n• Signing in to a LitArbi Server: when two-step sign-in or a new password must be set up in the browser first, LitArbi says so and opens the right page.\n• Translations keep their names: the provider and language at the end of a translation's file name are never cut, and DeepL's usage limits are named when one is reached.\nWindows 10 (1809) or later, x64 or ARM64."
+  "notes": "LitArbi 0.9.82-beta “Paris” (build 86): a security update for licences.\n• Licences are now signed with a new key. Please install this version before 31 December 2026.\n• From 1 January 2027 the licence service renews licences only for LitArbi 0.9.82 and later.\n• A licence the licence service no longer knows ends at the next check, with a message.\nWindows 10 (1809) or later, x64 or ARM64."
 }
